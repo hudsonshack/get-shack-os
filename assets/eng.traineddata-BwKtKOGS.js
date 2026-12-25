@@ -1,0 +1,1 @@
+var e=`/get-shack-os/assets/eng.traineddata-CYZ2qwst.gz`;export{e as default};
